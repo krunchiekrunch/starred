@@ -23,6 +23,7 @@
 - [cloud](#cloud)
 - [code](#code)
 - [command-line](#command-line)
+- [computer-vision](#computer-vision)
 - [cpp](#cpp)
 - [cryptography](#cryptography)
 - [csharp](#csharp)
@@ -215,6 +216,10 @@
 - [FabricSoul/gitfetch](https://github.com/FabricSoul/gitfetch) - A command-line GitHub contribution visualization tool written in Rust inspired by Neofetch
 - [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
 - [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) - 🖼️  A command-line system information tool written in bash 3.2+
+
+## computer-vision 
+
+- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
 
 ## cpp 
 
@@ -579,7 +584,6 @@
 - [kaduhi/pico-fractional-pll](https://github.com/kaduhi/pico-fractional-pll) - Pseudo Fractional PLL for RP2040
 - [Gypsy-Server/RadioMCU](https://github.com/Gypsy-Server/RadioMCU) - Playing FM transmitter on various Microcontrollers without using any external hardware
 - [scavenrage/PCIe-PC-Power-Control-ESP32-H2](https://github.com/scavenrage/PCIe-PC-Power-Control-ESP32-H2) - PCIe card with ESP32-H2 for remote PC power-on and reset via Home Assistant/Zigbee — powered from the PCIe 3.3Vaux rail, no extra cables.
-- [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
 - [saoto28/pineapple60](https://github.com/saoto28/pineapple60) - first ergonomic keyboard with Trackpoint
 - [ivars-vids/MXW01-Print](https://github.com/ivars-vids/MXW01-Print) - 
 - [fishstickle/neighborhoods](https://github.com/fishstickle/neighborhoods) - Neighborhoods scenery generator for XPlane
@@ -643,7 +647,6 @@
 - [wehooper4/Meshtastic-Hardware](https://github.com/wehooper4/Meshtastic-Hardware) - Meshtastic Hardware designs
 - [hackclub/hcb](https://github.com/hackclub/hcb) - 🏦 Open source, transparency-orientated fiscal sponsorship platform for hackers & creatives.
 - [Elecrow-RD/Elecrow-nRFLR1262-Wireless-Transceiver-Module](https://github.com/Elecrow-RD/Elecrow-nRFLR1262-Wireless-Transceiver-Module) - 
-- [JettStauver/memrise-hack](https://github.com/JettStauver/memrise-hack) - A Simple JS Hack For Memrise To Get Easy Points
 - [techiesms/GP-02-Test-Code-](https://github.com/techiesms/GP-02-Test-Code-) - 
 - [krunchiekrunch/nrf52-meshtastic](https://github.com/krunchiekrunch/nrf52-meshtastic) - [WIP] A credit card size, slim, low profile meshtastic pager powered by nRF52840
 - [krunchiekrunch/krunchboard](https://github.com/krunchiekrunch/krunchboard) - A custom 80% ISO mechanical keyboard powered by a Raspberry Pi Pico with KMK
