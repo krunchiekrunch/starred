@@ -195,7 +195,6 @@
 - [charliegerard/webusb-rtlsdr-aircraft-radar-system](https://github.com/charliegerard/webusb-rtlsdr-aircraft-radar-system) - Build an aircraft radar system using WebUSB and a RTL-SDR dongle to receive live data from airplanes 📡 ✈️
 - [indeox/sdr-aircraft-monitor](https://github.com/indeox/sdr-aircraft-monitor) - 
 - [humboldt123/mutuals](https://github.com/humboldt123/mutuals) - Visualize your network of mutual friends on Discord in a network graph.
-- [JettStauver/memrise-hack](https://github.com/JettStauver/memrise-hack) - A Simple JS Hack For Memrise To Get Easy Points
 - [af267/GeoFS-Extra-Vehicles](https://github.com/af267/GeoFS-Extra-Vehicles) - Extra vehicles in GeoFS presented by JXT
 - [dropalltables/catprinter](https://github.com/dropalltables/catprinter) - MXW01 Catprinter website for receipts and images.
 - [g1forfun/Pi-Monitor](https://github.com/g1forfun/Pi-Monitor) - Real-time Raspberry Pi 5 system monitor dashboard (CPU, memory, load, power, I/O) with Flask + Socket.IO
@@ -223,7 +222,6 @@
 - [HarukiToreda/Meshtastic-Experiments](https://github.com/HarukiToreda/Meshtastic-Experiments) - Just my own measurements and values
 - [kleampa/not-paid](https://github.com/kleampa/not-paid) - Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away
 - [Cryptkeeper/Minetrack](https://github.com/Cryptkeeper/Minetrack) - Minetrack makes it easy to keep an eye on your favorite Minecraft servers.
-- [RPi-Monitor/RPi-Monitor](https://github.com/RPi-Monitor/RPi-Monitor) - Real time monitoring for embedded devices
 - [tmquan2508/Q-bot-afk](https://github.com/tmquan2508/Q-bot-afk) - If you like this Minecraft bot with chat and commands, please give it a 1-star rating.
 - [krunchiekrunch/GeoFS-Better-NAV-Map](https://github.com/krunchiekrunch/GeoFS-Better-NAV-Map) - Changes the navigation map of GeoFS to another tile provider
 - [liriliri/eruda](https://github.com/liriliri/eruda) - Console for mobile browsers
@@ -415,6 +413,7 @@
 - [louis-e/arnis](https://github.com/louis-e/arnis) - Generate any location from the real world in Minecraft with a high level of detail.
 - [malted/malted.dev](https://github.com/malted/malted.dev) - My personal site. It's a server-rendered, streamed plaintext file.
 - [ClementTsang/bottom](https://github.com/ClementTsang/bottom) - Yet another cross-platform graphical process/system monitor.
+- [RPi-Monitor/RPi-Monitor](https://github.com/RPi-Monitor/RPi-Monitor) - Real time monitoring for embedded devices
 - [sioodmy/todo](https://github.com/sioodmy/todo) - Simple todo cli program written in rust
 - [FabricSoul/gitfetch](https://github.com/FabricSoul/gitfetch) - A command-line GitHub contribution visualization tool written in Rust inspired by Neofetch
 - [gorilla-devs/GDLauncher-Carbon](https://github.com/gorilla-devs/GDLauncher-Carbon) - GDLauncher Carbon is a simple, yet powerful Minecraft custom launcher with a strong focus on the user experience
