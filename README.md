@@ -186,6 +186,7 @@
 
 ## JavaScript 
 
+- [tobychui/DezKVM-Go](https://github.com/tobychui/DezKVM-Go) - A mini KVM over USB device for sysadmins to use their laptop to control headless computers or servers
 - [krunchiekrunch/GeoFS-Aircraft-Icon-Replacer](https://github.com/krunchiekrunch/GeoFS-Aircraft-Icon-Replacer) - Replace aircaft icons in the NAV map for better visiblity
 - [tanishisherewithhh/ImperialsBot](https://github.com/tanishisherewithhh/ImperialsBot) - Minecraft bot using mineflayer to chat spam, safeguard bases and many other utility functions. 3D display using prismarine viewer of the bot
 - [adhyys07/TermoSlack](https://github.com/adhyys07/TermoSlack) - 
