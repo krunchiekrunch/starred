@@ -342,6 +342,7 @@
 
 ## Python 
 
+- [mgrone/yagi1090](https://github.com/mgrone/yagi1090) - 
 - [radioharris/orthostudio-xp](https://github.com/radioharris/orthostudio-xp) - Real photos under your aircraft in X-Plane 12. Stream them as you fly, or build tiles to keep. Free and open source, on Mac, Windows and Linux.
 - [dronemapper-io/apple-maps-proxy](https://github.com/dronemapper-io/apple-maps-proxy) - A small python Flask service that proxies Apple MapKit satellite tile requests.
 - [MlCAH68/TinySDR](https://github.com/MlCAH68/TinySDR) - a small terminal based SDR application
