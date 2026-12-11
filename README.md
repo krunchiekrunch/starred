@@ -242,7 +242,6 @@
 - [Qantas94Heavy/autopilot-pp](https://github.com/Qantas94Heavy/autopilot-pp) - Adds separate autopilot features and improved control to the default autopilot in GeoFS, a free-to-play online flight simulator.
 - [gefs-plugins/fmc-requirejs](https://github.com/gefs-plugins/fmc-requirejs) - Flight Management Computer for GeoFS (third party plugin)
 - [kolos26/GEOFS-LiverySelector](https://github.com/kolos26/GEOFS-LiverySelector) - Unified livery handler addon for GeoFS.
-- [Ferhatduran55/geofs-experimental-fi](https://github.com/Ferhatduran55/geofs-experimental-fi) - Experimental flight interface for GeoFS Pilots.
 - [epranka/descent-app](https://github.com/epranka/descent-app) - Top of descent path calculator. Let's calculate your descent!
 - [lilrosalyn/tracc](https://github.com/lilrosalyn/tracc) - A discord bot that joins a minecraft server and logs chat to a channel
 - [bypassiwastaken/buypass](https://github.com/bypassiwastaken/buypass) - Opening blocked sites with the PaymentRequest API
@@ -473,6 +472,7 @@
 - [meshtastic/web](https://github.com/meshtastic/web) - Meshtastic Web Client/JS Monorepo
 - [MauriceNino/dashdot](https://github.com/MauriceNino/dashdot) - A simple, modern server dashboard, primarily used by smaller private servers
 - [zyplos/myimages.zip](https://github.com/zyplos/myimages.zip) - an online mockup of the 7zip ui where you can find my favorite images
+- [Ferhatduran55/geofs-experimental-fi](https://github.com/Ferhatduran55/geofs-experimental-fi) - Experimental flight interface for GeoFS Pilots.
 - [WorldEditAxe/eaglerproxy](https://github.com/WorldEditAxe/eaglerproxy) - A standalone implemention of the BungeeCord plugin for EaglercraftX, now with online vanilla server support!
 - [HeyPuter/puter](https://github.com/HeyPuter/puter) - 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
 - [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) - The most customizable typing website with a minimalistic design and a ton of features. Test yourself in various modes, track your progress and improve your speed.
