@@ -253,7 +253,6 @@
 - [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) - 30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. 
 - [blueedgetechno/win11React](https://github.com/blueedgetechno/win11React) - Windows 11 in React 💻🌈⚡
 - [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) - :zap: Dynamically generated stats for your github readmes
-- [ygev/Trojan.JS.YouAreAnIdiot](https://github.com/ygev/Trojan.JS.YouAreAnIdiot) - recreation of the You Are An Idiot virus except i'm not smart enough to recreate its true functionality
 - [krunchiekrunch/Bookmarklet](https://github.com/krunchiekrunch/Bookmarklet) - A collection of bookmarklets!
 
 ## Jinja 
