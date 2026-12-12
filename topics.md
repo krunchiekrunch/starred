@@ -823,7 +823,6 @@
 - [DataGraph1/MC-Live-Wallpaper](https://github.com/DataGraph1/MC-Live-Wallpaper) - Automatically changes your wallpaper to a Minecraft screenshot with equivalent in game time and weather to real life
 - [pmndrs/racing-game](https://github.com/pmndrs/racing-game) - 🏎 Open source racing game developed by everyone willing
 - [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot) - Create Reddit Videos with just✨ one command ✨
-- [ygev/Trojan.JS.YouAreAnIdiot](https://github.com/ygev/Trojan.JS.YouAreAnIdiot) - recreation of the You Are An Idiot virus except i'm not smart enough to recreate its true functionality
 - [krunchiekrunch/Bookmarklet](https://github.com/krunchiekrunch/Bookmarklet) - A collection of bookmarklets!
 
 ## pentesting 
