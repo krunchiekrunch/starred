@@ -223,7 +223,7 @@
 
 ## cpp 
 
-- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors inside Sony headphones as a low-latency Windows and MacOS head tracker for OpenTrack and simulator games.
+- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors in Sony headphones for low-latency head tracking in OpenTrack and simulator games on Windows, macOS, and Linux (preview).
 - [overmighty/i-use-arch-btw](https://github.com/overmighty/i-use-arch-btw) - "I use Arch btw" but it's a Turing-complete programming language.
 
 ## cryptography 
@@ -244,7 +244,7 @@
 
 ## cybersecurity 
 
-- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 12,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
+- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 24,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
 - [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) - Small offensive network toolkit for Raspberry Pi (+ Waveshare 1.44″ LCD HAT) and Cardputer Zero inspired by pager and sharkjack fonctionnalities.  For redteam and educational purposes only.
 
 ## data 
@@ -458,6 +458,7 @@
 
 - [IainKay/ram-altman](https://github.com/IainKay/ram-altman) - Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop
+- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors in Sony headphones for low-latency head tracking in OpenTrack and simulator games on Windows, macOS, and Linux (preview).
 - [ungive/discord-music-presence](https://github.com/ungive/discord-music-presence) - The Discord music status that works with any media player
 - [danielewood/sierra-wireless-modems](https://github.com/danielewood/sierra-wireless-modems) - EM7565/EM7455/MC7455 - Modem Configuration
 - [byrantech/laptop](https://github.com/byrantech/laptop) - anyon_e, a highly integrated, high end, open source laptop. Attempt the impossible.
@@ -477,7 +478,7 @@
 
 - [radioharris/orthostudio-xp](https://github.com/radioharris/orthostudio-xp) - Real photos under your aircraft in X-Plane 12. Stream them as you fly, or build tiles to keep. Free and open source, on Mac, Windows and Linux.
 - [xevrion/hatchzip](https://github.com/xevrion/hatchzip) - HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop
-- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors inside Sony headphones as a low-latency Windows and MacOS head tracker for OpenTrack and simulator games.
+- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors in Sony headphones for low-latency head tracking in OpenTrack and simulator games on Windows, macOS, and Linux (preview).
 - [ungive/discord-music-presence](https://github.com/ungive/discord-music-presence) - The Discord music status that works with any media player
 - [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 - [Dr-Noob/cpufetch](https://github.com/Dr-Noob/cpufetch) - Simple yet fancy CPU architecture fetching tool
@@ -565,7 +566,7 @@
 
 ## osint 
 
-- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 12,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
+- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 24,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
 
 ## others 
 
@@ -859,7 +860,7 @@
 
 ## python 
 
-- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 12,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
+- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 24,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
 - [chrisdiana/TinyCity](https://github.com/chrisdiana/TinyCity) - TinyCity is a city simulation game inspired by SimCity for MicroPython
 - [juanpabloaj/slacker-cli](https://github.com/juanpabloaj/slacker-cli) - Messages to slack from command line
 - [PinThePenguinOne/MXW01_Thermal-Printer-Tool](https://github.com/PinThePenguinOne/MXW01_Thermal-Printer-Tool) - A command-line interface (CLI) tool written in Python to control and print images or text to mxw01 thermal printers using the Bluetooth LE protocol.
@@ -937,7 +938,7 @@
 
 ## security-tools 
 
-- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 12,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
+- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 24,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
 - [7h30th3r0n3/Raspyjack](https://github.com/7h30th3r0n3/Raspyjack) - Small offensive network toolkit for Raspberry Pi (+ Waveshare 1.44″ LCD HAT) and Cardputer Zero inspired by pager and sharkjack fonctionnalities.  For redteam and educational purposes only.
 
 ## self-hosted 
@@ -1060,7 +1061,7 @@
 
 ## windows-11 
 
-- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors inside Sony headphones as a low-latency Windows and MacOS head tracker for OpenTrack and simulator games.
+- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors in Sony headphones for low-latency head tracking in OpenTrack and simulator games on Windows, macOS, and Linux (preview).
 - [blueedgetechno/win11React](https://github.com/blueedgetechno/win11React) - Windows 11 in React 💻🌈⚡
 
 ## youtube 
