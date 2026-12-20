@@ -104,7 +104,7 @@
 
 ## C++ 
 
-- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors inside Sony headphones as a low-latency Windows and MacOS head tracker for OpenTrack and simulator games.
+- [NicholasSlattery/sony-head-tracker](https://github.com/NicholasSlattery/sony-head-tracker) - Use the motion sensors in Sony headphones for low-latency head tracking in OpenTrack and simulator games on Windows, macOS, and Linux (preview).
 - [ungive/discord-music-presence](https://github.com/ungive/discord-music-presence) - The Discord music status that works with any media player
 - [puzrin/reflow_micro](https://github.com/puzrin/reflow_micro) - Compact reflow soldering table with Bluetooth control
 - [CentyLab/PocketPD](https://github.com/CentyLab/PocketPD) - Opensource firmware for PocketPD
@@ -344,7 +344,7 @@
 - [radioharris/orthostudio-xp](https://github.com/radioharris/orthostudio-xp) - Real photos under your aircraft in X-Plane 12. Stream them as you fly, or build tiles to keep. Free and open source, on Mac, Windows and Linux.
 - [dronemapper-io/apple-maps-proxy](https://github.com/dronemapper-io/apple-maps-proxy) - A small python Flask service that proxies Apple MapKit satellite tile requests.
 - [MlCAH68/TinySDR](https://github.com/MlCAH68/TinySDR) - a small terminal based SDR application
-- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 12,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
+- [thalha-a9/helix](https://github.com/thalha-a9/helix) - Username OSINT across about 24,000 sites. Every hit re-checked live against made-up usernames, every site tested daily, sealed evidence. Runs on your machine and names itself in every request. pipx in
 - [allangood/rtlamr2mqtt](https://github.com/allangood/rtlamr2mqtt) - Docker container to send rtlamr readings to a mqtt broker
 - [PiLiDAR/PiLiDAR](https://github.com/PiLiDAR/PiLiDAR) - an open-source, low-cost DIY 360° LiDAR scanner and panoramic 3D reconstruction system.
 - [Robbyant/lingbot-map](https://github.com/Robbyant/lingbot-map) - [ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction
