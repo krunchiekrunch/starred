@@ -571,6 +571,7 @@
 
 ## others 
 
+- [RawMechatronicsOrg/TrueToSize](https://github.com/RawMechatronicsOrg/TrueToSize) - Closed-loop 3D printer calibration with an ordinary flatbed scanner: print a test, scan it, get a number for the settings
 - [mgrone/yagi1090](https://github.com/mgrone/yagi1090) - 
 - [tobychui/DezKVM-Go](https://github.com/tobychui/DezKVM-Go) - A mini KVM over USB device for sysadmins to use their laptop to control headless computers or servers
 - [espkvm/espkvm](https://github.com/espkvm/espkvm) - IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS
