@@ -322,7 +322,6 @@
 - [markbirss/MESHSTICK](https://github.com/markbirss/MESHSTICK) - diy CH341 USB-TO-SPI SX1262 LR1121 LoRa Meshstick
 - [AGB556/BISMUTH](https://github.com/AGB556/BISMUTH) - Official Repo For BISMUTH Custom 3D Printer
 - [NomDeTom/NiceRa](https://github.com/NomDeTom/NiceRa) - I like small nodes and I cannot lie. NRF52 Pro-Micro nodes with SX1262 radios.
-- [harishnkr/bsol](https://github.com/harishnkr/bsol) - grub2 blue-screen-of-life theme
 - [ploopyco/trackpad](https://github.com/ploopyco/trackpad) - A high-performance, open-source trackpad, powered by QMK.
 - [gargomoma/fakeTec_pcb](https://github.com/gargomoma/fakeTec_pcb) - A low-cost nrf52 device.
 - [splitbrain/rpibplusleaf](https://github.com/splitbrain/rpibplusleaf) - Raspberry Pi B+ Pinout Leaf
@@ -340,6 +339,7 @@
 
 ## Python 
 
+- [RawMechatronicsOrg/TrueToSize](https://github.com/RawMechatronicsOrg/TrueToSize) - Closed-loop 3D printer calibration with an ordinary flatbed scanner: print a test, scan it, get a number for the settings
 - [mgrone/yagi1090](https://github.com/mgrone/yagi1090) - 
 - [radioharris/orthostudio-xp](https://github.com/radioharris/orthostudio-xp) - Real photos under your aircraft in X-Plane 12. Stream them as you fly, or build tiles to keep. Free and open source, on Mac, Windows and Linux.
 - [dronemapper-io/apple-maps-proxy](https://github.com/dronemapper-io/apple-maps-proxy) - A small python Flask service that proxies Apple MapKit satellite tile requests.
@@ -430,6 +430,7 @@
 - [Szerwigi1410/brokefetch](https://github.com/Szerwigi1410/brokefetch) - The neofetch but "better"
 - [mklements/OLED_Stats](https://github.com/mklements/OLED_Stats) - OLED Stats Display Script For Raspberry Pi
 - [wiedehopf/graphs1090](https://github.com/wiedehopf/graphs1090) - Graphs for readsb / dump1090-fa / dump1090 (based on dump1090-tools by mutability)
+- [harishnkr/bsol](https://github.com/harishnkr/bsol) - grub2 blue-screen-of-life theme
 - [mvaisakh/wsl-distro-tars](https://github.com/mvaisakh/wsl-distro-tars) - A script that creates importable tar files for Windows Subsystem for Linux (WSL2). These files can be used to install any Linux distribution of your choice, provided it is available on Docker.
 - [SpotX-Official/SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) - SpotX Mac and Linux adblocker for the Spotify desktop client, in Bash
 - [usgraphics/usgc-machine-report](https://github.com/usgraphics/usgc-machine-report) - TR-100 Machine Report
