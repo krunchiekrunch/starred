@@ -130,7 +130,7 @@
 ## Go 
 
 - [jpbruinsslot/slack-term](https://github.com/jpbruinsslot/slack-term) - Slack client for your terminal
-- [yegors/co-atc](https://github.com/yegors/co-atc) - Air traffic control simulator that leverages local SDRs for ADSB telemetry and VHF coms with optional "AI based capabilities"
+- [yegors/co-atc](https://github.com/yegors/co-atc) - Air traffic station in one program: plug in an RTL-SDR, HackRF or Airspy and watch, hear and read the airspace around your airport.
 - [shazow/ssh-chat](https://github.com/shazow/ssh-chat) - Chat over SSH.
 - [DuroCodes/doubloonz](https://github.com/DuroCodes/doubloonz) - high seas prize calculator
 - [mik3y/flightmon](https://github.com/mik3y/flightmon) - Simple command-line "GUI" for showing current dump1090/readsb data
