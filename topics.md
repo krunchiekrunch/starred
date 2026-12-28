@@ -641,7 +641,7 @@
 - [CentyLab/PocketPD_HW](https://github.com/CentyLab/PocketPD_HW) - Hardware repo for PocketPD
 - [humboldt123/mutuals](https://github.com/humboldt123/mutuals) - Visualize your network of mutual friends on Discord in a network graph.
 - [machdyne/blaustahl](https://github.com/machdyne/blaustahl) - Blaustahl Storage Device
-- [yegors/co-atc](https://github.com/yegors/co-atc) - Air traffic control simulator that leverages local SDRs for ADSB telemetry and VHF coms with optional "AI based capabilities"
+- [yegors/co-atc](https://github.com/yegors/co-atc) - Air traffic station in one program: plug in an RTL-SDR, HackRF or Airspy and watch, hear and read the airspace around your airport.
 - [mitxela/ddc-oled](https://github.com/mitxela/ddc-oled) - 
 - [Keyaan-07/RP2040-mini-SDR](https://github.com/Keyaan-07/RP2040-mini-SDR) - An attempt to make an SDR using the RP2040.
 - [adammakesthingsdev/Orpheus-Pico-Kicad](https://github.com/adammakesthingsdev/Orpheus-Pico-Kicad) - Kicad files and JLCPCB production gerbers for Orpheus Pico
